@@ -1,0 +1,9 @@
+{
+  "version": "1.2.1",
+  "downloadUrls": [
+    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.2.1/bunny-desktop-pet-windows.zip",
+    "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip"
+  ],
+  "downloadUrl": "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip",
+  "notes": "v1.2.1：修复在线升级连不上 GitHub 的问题——更新源改为双源容错（jsDelivr 国内镜像优先、GitHub 兜底），失败自动重试并换源，报错说人话。含 v1.2.0 全部内容：兔仔逐帧动画、养成系统。存档自动保存，升级不清档。"
+}
