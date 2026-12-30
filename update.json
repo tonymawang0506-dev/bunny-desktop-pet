@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "downloadUrls": [
-    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.3.0/bunny-desktop-pet-windows.zip",
+    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.4.0/bunny-desktop-pet-windows.zip",
     "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip"
   ],
   "downloadUrl": "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip",
-  "notes": "v1.3.0：兔仔整体缩小（默认约原来的七成），形象完整显示、耳朵不再被窗口裁掉；装扮（蝴蝶结/小草帽/墨镜/围巾/小皇冠）按待机/跳跃/睡觉/吃东西各姿势重新对位，随大小档缩放。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可。存档自动保存，升级不清档。"
+  "notes": "v1.4.0：身上的装扮下架，买过的装扮按原价退金币（升级后首次启动兔仔会告诉你退了多少）。商店上新玩具/道具/家居：草球、小皮球、食盆、小地毯、胡萝卜抱枕、钻洞隧道、小木桥、兔子小屋，买下自动摆在兔仔身边，可在商店收起；陪玩追皮球、睡觉钻小屋、溜达钻隧道、喂食食盆会动。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可。存档自动保存，升级不清档。"
 }
