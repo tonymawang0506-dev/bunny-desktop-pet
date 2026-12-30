@@ -1,9 +1,9 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "downloadUrls": [
-    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.4.3/bunny-desktop-pet-windows.zip",
+    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.4.4/bunny-desktop-pet-windows.zip",
     "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip"
   ],
   "downloadUrl": "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip",
-  "notes": "v1.4.3：修复在线升级下载后不重启的问题（更新脚本中文路径乱码），升级全程写日志、失败弹窗说明并可手动升级；状态面板独立小窗口贴在兔仔旁边不挡动作；更新清单多镜像源直升最新版。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可。存档自动保存，升级不清档。"
+  "notes": "v1.4.4：新增拎耳朵互动——按住拖拽兔仔会被拎起来来回悠，摆幅随拖动速度，松手落地弹一下。含 v1.4.3 在线升级重启修复（更新脚本中文路径乱码、升级写日志、失败弹窗）和状态面板独立小窗口（贴在兔仔旁边不挡动作）。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可。存档自动保存，升级不清档。"
 }
