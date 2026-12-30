@@ -1,9 +1,9 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "downloadUrls": [
-    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.4.1/bunny-desktop-pet-windows.zip",
+    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.4.2/bunny-desktop-pet-windows.zip",
     "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip"
   ],
   "downloadUrl": "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip",
-  "notes": "v1.4.1：状态面板改成独立小窗口，打开时贴在兔仔旁边（贴屏幕右边缘自动改左侧），不再挡住兔仔和动作；面板可拖动，数值实时刷新。修复检查更新时镜像清单缓存停在旧版的问题，以后直升最新版。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可。存档自动保存，升级不清档。"
+  "notes": "v1.4.2：状态面板改成独立小窗口，打开时贴在兔仔旁边（贴屏幕右边缘自动改左侧），不再挡住兔仔和动作；面板可拖动，数值实时刷新。修复检查更新时镜像清单缓存停在旧版的问题，以后直升最新版。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可。存档自动保存，升级不清档。"
 }
