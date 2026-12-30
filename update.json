@@ -1,9 +1,9 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "downloadUrls": [
-    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.5.0/bunny-desktop-pet-windows.zip",
+    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.5.1/bunny-desktop-pet-windows.zip",
     "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip"
   ],
   "downloadUrl": "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip",
-  "notes": "v1.5.0 QQ宠物式大更新：新增打工（赚钱，智力每5分钟-2）、学习（智力+1/分钟）、旅游（25%概率带回纪念品收藏摆在身边）；状态面板新增智力值，排泄改清洁值。衰减按新规矩：成长/学习/打工/旅游饥饿清洁每分钟-2，玩耍闲逛每分钟-4，食物回复量和价格已再平衡（胡萝卜+50饥饿卖6金币），离线封顶保护不饿死，记得常互动喂食清理。上学系统：小学/中学/大学各4门智力课程（语文数学英语科学，每门2节），某级课程全部上完才能上任意一门下一级课程，开课要买课本、智力达门槛（小学10/中学40/大学90），整级毕业奖学金小学20/中学50/大学100金币，可补领。右键菜单按QQ宠物分级：喂养宠物/宠物旅游/宠物娱乐/宠物状态/商店/设置/帮助。在线升级全程进度条：检查中、下载百分比、下载完成、准备重启、替换中、重启完成都可见。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可，存档兼容不清档。"
+  "notes": "v1.5.1：1) 被拎姿势重做——拖拽时兔仔是被拎着后颈悬垂的样子，身体竖直下垂、四肢垂摆、耳朵上提，专属帧动画加钟摆摆动，不再是站立图旋转。2) 拎起打断当前状态：散步/奔跑中被拎，松手落地后变成站立发呆或睡觉，不接着原来的活动。3) 旅游分档：短途20分钟路费25金币、纪念品概率25%、好感+4；长途40分钟路费40金币（每分钟更便宜）、纪念品概率50%、好感+10，星星瓶/矿石/小雪人等稀有纪念品只有长途才带得回。4) 经济再平衡：陪玩金币6→3且冷却3分钟→10分钟，摸头金币+1（3分钟冷却），掉金币2~6个且更稀有，打工15/30/60分钟约赚10/24/60；课本涨价（小学25/中学50/大学100），玩具家居涨价（小屋350），食物回复量加大（胡萝卜饥饿+80卖6金币、尿垫清洁+80卖4金币）。攒大件需要几天，每天多次互动。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可，存档兼容不清档。"
 }
