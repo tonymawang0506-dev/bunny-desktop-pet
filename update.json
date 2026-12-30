@@ -1,9 +1,9 @@
 {
-  "version": "1.4.4",
+  "version": "1.5.0",
   "downloadUrls": [
-    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.4.4/bunny-desktop-pet-windows.zip",
+    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.5.0/bunny-desktop-pet-windows.zip",
     "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip"
   ],
   "downloadUrl": "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip",
-  "notes": "v1.4.4：新增拎耳朵互动——按住拖拽兔仔会被拎起来来回悠，摆幅随拖动速度，松手落地弹一下。含 v1.4.3 在线升级重启修复（更新脚本中文路径乱码、升级写日志、失败弹窗）和状态面板独立小窗口（贴在兔仔旁边不挡动作）。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可。存档自动保存，升级不清档。"
+  "notes": "v1.5.0 QQ宠物式大更新：新增打工（赚钱，智力每5分钟-2）、学习（智力+1/分钟）、旅游（25%概率带回纪念品收藏摆在身边）；状态面板新增智力值，排泄改清洁值。衰减按新规矩：成长/学习/打工/旅游饥饿清洁每分钟-2，玩耍闲逛每分钟-4，食物回复量和价格已再平衡（胡萝卜+50饥饿卖6金币），离线封顶保护不饿死，记得常互动喂食清理。上学系统：小学/中学/大学各4门智力课程（语文数学英语科学，每门2节），某级课程全部上完才能上任意一门下一级课程，开课要买课本、智力达门槛（小学10/中学40/大学90），整级毕业奖学金小学20/中学50/大学100金币，可补领。右键菜单按QQ宠物分级：喂养宠物/宠物旅游/宠物娱乐/宠物状态/商店/设置/帮助。在线升级全程进度条：检查中、下载百分比、下载完成、准备重启、替换中、重启完成都可见。新用户请下载完整安装包 bunny-pet-full-windows.zip；已装用户在线升级即可，存档兼容不清档。"
 }
