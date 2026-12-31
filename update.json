@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "downloadUrls": [
-    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.6.0/bunny-desktop-pet-windows.zip",
+    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.6.1/bunny-desktop-pet-windows.zip",
     "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip"
   ],
   "downloadUrl": "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip",
-  "notes": "v1.6.0 等级成长大更新：1) 加入等级与成长值——在线时长累积成长（无心情值），所有人从1级开始，约2-3天到5级解锁旅游，30级封顶；面板显示等级、成长进度百分比，升级有庆祝。2) 饥饿/清洁按对照表：上限=3000+等级×100（最高6000），饥饿五档（吃撑了/吃得很饱/不饿/有点饿/饿了）、清洁四档（干干净净/还算干净/好痒啊/蓬头垢面），面板显示百分比和状态词，旧存档数值按比例迁移。3) 疾病系统：饿了或蓬头垢面扣生命，生命到50以下概率患病（感冒/肠胃不适/皮肤痒/发烧），看病30金币确诊，商店买对症药或万能药（可不看病直接买万能药），喂药康复；生病不能打工/学习/上学/旅游/陪玩。4) 旅游5级解锁，打工/学习/游戏/生病中不能旅游，菜单置灰说明。5) 拎起可满屏拖拽，松开飘落到屏幕底部，落地摔倒冒星星再爬起。6) 金币增速再降：陪玩/捡金币每次1-2个，摸头1个，打工15/30/60分钟约赚7/17/42。7) 在线升级根治：改应用内解压替换+自动重启，不再用PowerShell脚本，失败回滚旧版并弹窗，全程日志。注意：从1.5.x升上来用的还是旧升级方式，若点升级没重启，请手动覆盖一次（升级包解压把resources和locales复制进程序文件夹），升到1.6.0后在线升级走新机制。新用户下载完整安装包 bunny-pet-full-windows.zip；存档不清档。"
+  "notes": "v1.6.1 食物恢复量下调：胡萝卜饥饿+10%（2金币）、提摩西草+12%生命+3（2金币）、苹果片+20%好感+2（4金币）、草饼+22%生命+5好感+1（5金币）、营养膏生命+40饥饿+30%不变（35金币）。清理用品同步下调：尿垫清洁+15%（2金币）、清洁喷雾+30%好感+3（4金币）。配套放慢衰减：安静-0.1%/分钟、活跃-0.2%/分钟，陪玩消耗饥饿-3%清洁-2%，一天喂约3次花约20金币。注意：能在线升级的最低已装版本是1.6.0（应用内升级机制）；1.5.x及更早点升级用的是旧机制，可能下载完不重启，请手动覆盖一次（升级包解压把resources和locales复制进程序文件夹，或下完整包覆盖），存档不清。新用户下载完整安装包 bunny-pet-full-windows.zip。"
 }
