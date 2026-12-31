@@ -1,9 +1,9 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "downloadUrls": [
-    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.6.1/bunny-desktop-pet-windows.zip",
+    "https://cdn.jsdelivr.net/gh/tonymawang0506-dev/bunny-desktop-pet@v1.6.2/bunny-desktop-pet-windows.zip",
     "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip"
   ],
   "downloadUrl": "https://github.com/tonymawang0506-dev/bunny-desktop-pet/releases/latest/download/bunny-desktop-pet-windows.zip",
-  "notes": "v1.6.1 食物恢复量下调：胡萝卜饥饿+10%（2金币）、提摩西草+12%生命+3（2金币）、苹果片+20%好感+2（4金币）、草饼+22%生命+5好感+1（5金币）、营养膏生命+40饥饿+30%不变（35金币）。清理用品同步下调：尿垫清洁+15%（2金币）、清洁喷雾+30%好感+3（4金币）。配套放慢衰减：安静-0.1%/分钟、活跃-0.2%/分钟，陪玩消耗饥饿-3%清洁-2%，一天喂约3次花约20金币。注意：能在线升级的最低已装版本是1.6.0（应用内升级机制）；1.5.x及更早点升级用的是旧机制，可能下载完不重启，请手动覆盖一次（升级包解压把resources和locales复制进程序文件夹，或下完整包覆盖），存档不清。新用户下载完整安装包 bunny-pet-full-windows.zip。"
+  "notes": "v1.6.2 智力增速下调（约降到原来的1/3）：学习每3分钟智力+1（学10/20/30分钟约+3/+7/+10）；上学每节课智力+2，整级毕业额外+5；打工智力消耗加大到每5分钟-3。智力门槛不变（小学10/中学40/大学90，上限120）。注意：能在线升级的最低已装版本是1.6.0（应用内升级机制）；1.5.x及更早点升级用的是旧机制，可能下载完不重启，请手动覆盖一次（升级包解压把resources和locales复制进程序文件夹，或下完整包覆盖），存档不清。新用户下载完整安装包 bunny-pet-full-windows.zip。"
 }
